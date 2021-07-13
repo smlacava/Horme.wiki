@@ -2,12 +2,12 @@
 <br>
 &nbsp; &nbsp; Introduction to the toolbox.
 <br><br>
-[Commands](https://github.com/smlacava/Horme/Commands)
+[Commands](https://github.com/smlacava/Horme/wiki/Commands)
 <br>
 &nbsp; &nbsp; Description of commands usage and <br /> 
 &nbsp; &nbsp; related functionalities
 <br><br>
-[Interactions](https://github.com/smlacava/Horme/Interactions)
+[Interactions](https://github.com/smlacava/Horme/wiki/Interactions)
 <br>
 &nbsp; &nbsp; Available user interactions with the <br /> 
 &nbsp; &nbsp; brain figure
