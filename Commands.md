@@ -3,7 +3,7 @@
 ***HORME*** makes use of a single command, *brain3D*, and the various functionalities are used depending on which parameters are used:
 
 <p align="center">
-brain3D(chanlocs, highlight, second_highlight, show_labels, links)
+<b>brain3D(chanlocs, highlight, second_highlight, show_labels, links)</b>
 </p>
 
 The following paragraphs shows the various possible configurations.
@@ -15,7 +15,7 @@ The following paragraphs shows the various possible configurations.
 It is always possible to use the *brain3D* command without any parameter:
 
 <p align="center">
-brain3D()
+<b>brain3D()</b>
 </p>
 
 In this case, only the brain will be shown, allowing to manually rotate it.
@@ -31,7 +31,7 @@ In this case, only the brain will be shown, allowing to manually rotate it.
 HORME allows to display the eventually used set of electrodes, by making use of the first parameter, *chanlocs*:
 
 <p align="center">
-brain3D(chanlocs)
+<b>brain3D(chanlocs)</b>
 </p>
 
 The chanlocs parameter must be a structure with at least four fields:
@@ -43,13 +43,13 @@ An example of this structure is contained within the https://github.com/smlacava
 These electrodes, in black by default, can also be highlighted, by choosing which of them have to be colored in red through the *highlight* parameter, represented by a structure in the same format of the chanlocs one, containing information about the electrodes which have to be highlighted in red:
 
 <p align="center">
-brain3D(chanlocs, highlight)
+<b>brain3D(chanlocs, highlight)</b>
 </p>
 
 It is also possible to highlight some of them in blue, through a third parameter, *second_highlight*:
 
 <p align="center">
-brain3D(chanlocs, highlight, second_highlight)
+<b>brain3D(chanlocs, highlight, second_highlight)</b>
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@ brain3D(chanlocs, highlight, second_highlight)
 In order to avoid highlighting them when using the command with more parameters, it is simply possible to assign an empty array to these parameters:
 
 <p align="center">
-brain3D(chanlocs, [ ], [ ], ...)
+<b>brain3D(chanlocs, [ ], [ ], ...)</b>
 </p>
 
 <br><br>
@@ -69,7 +69,7 @@ brain3D(chanlocs, [ ], [ ], ...)
 Optionally, this toolbox is also able to show the labels associated to each electrode by using the fourth parameter, *show_labels*:
 
 <p align="center">
-brain3D(chanlocs, highlight, second_highlight, show_labels)
+<b>brain3D(chanlocs, highlight, second_highlight, show_labels)</b>
 </p>
 
 This parameter can assume two values:
@@ -87,7 +87,7 @@ This parameter can assume two values:
 The last available functionality is the possibility to link pairs of electrodes, through the last parameter, *links*:
 
 <p align="center">
-brain3D(chanlocs, highlight, second_highlight, show_labels, links)
+<b>brain3D(chanlocs, highlight, second_highlight, show_labels, links)</b>
 </p>
 
 This parameter must be a string matrix in which on each row contains the pair of names of the electrodes which have to be linked, as in the following example:
