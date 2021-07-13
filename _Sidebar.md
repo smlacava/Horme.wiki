@@ -4,8 +4,10 @@
 <br><br>
 [Commands](https://github.com/smlacava/Horme/Commands)
 <br>
-&nbsp; &nbsp; Description of commands usage and related functionalities
+&nbsp; &nbsp; Description of commands usage and <br /> 
+&nbsp; &nbsp; related functionalities
 <br><br>
 [Interactions](https://github.com/smlacava/Horme/Interactions)
 <br>
-&nbsp; &nbsp; Available user interactions with the figure
+&nbsp; &nbsp; Available user interactions with the <br /> 
+&nbsp; &nbsp; brain figure
