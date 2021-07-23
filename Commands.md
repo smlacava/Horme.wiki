@@ -3,7 +3,7 @@
 ***HORME*** makes use of a single command, *brain3D*, and the various functionalities are used depending on which parameters are used:
 
 <p align="center">
-<b>brain3D(chanlocs, highlight, second_highlight, show_labels, links)</b>
+<b>brain3D(chanlocs, highlight, second_highlight, show_labels, links, intensities)</b>
 </p>
 
 The following paragraphs shows the various possible configurations.
@@ -84,7 +84,7 @@ This parameter can assume two values:
 
 # Show links - 5 parameters
 
-The last available functionality is the possibility to link pairs of electrodes, through the last parameter, *links*:
+Another functionality of this tool is to link pairs of electrodes, through the fifth parameter, *links*:
 
 <p align="center">
 <b>brain3D(chanlocs, highlight, second_highlight, show_labels, links)</b>
@@ -101,4 +101,26 @@ This parameter must be a string matrix in which on each row contains the pair of
 
 <p align="center">
   <img src="https://github.com/smlacava/Horme/blob/main/Images/links.png" width="600" title="Links">
+</p>
+
+<br><br>
+
+# Show links intensities - 6 parameters
+
+The last available functionality is the possibility to draw colored links, rather black ones, through the last parameter, *intensities*:
+
+<p align="center">
+<b>brain3D(chanlocs, highlight, second_highlight, show_labels, links, intensities)</b>
+</p>
+
+This parameter must be an unidimensional array (either a column array or a row one), composed of real numbers, one for each pair of links, as in the following example:
+
+<p align="center">
+<b>intensities = [1, 1.5, -4, -5, 0.67, 0]</b>
+</p>
+
+These values will be mapped in the [jet colormap](https://it.mathworks.com/help/matlab/ref/jet.html), centered towards 0 and normalized by the highest absolute value (*intensities = intensities/max(abs(intensities)))*). For example, an intensity with a strongly positive value will be represented as a red link, while a strongly negative value will generate a blue link.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Horme/blob/main/Images/intensities.png" width="600" title="Links">
 </p>
