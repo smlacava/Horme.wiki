@@ -21,10 +21,10 @@ Optionally, this toolbox is also able to show the labels associated to each elec
   <img src="https://github.com/smlacava/Horme/blob/main/Images/labels.png" width="600" title="Labels">
 </p>
 
-Another functionality is the possibility to link pairs of electrodes.
+Another functionality is the possibility to link pairs of electrodes, either through black or colored links.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Horme/blob/main/Images/links.png" width="600" title="Links">
+  <img src="https://github.com/smlacava/Horme/blob/main/Images/intensities.png" width="600" title="Links">
 </p>
 
 The explaination of the usage of the provided functionalities can be found in the [commands section](https://github.com/smlacava/Horme/wiki/Commands) of the wiki.
