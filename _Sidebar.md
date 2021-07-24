@@ -11,3 +11,8 @@
 <br>
 &nbsp; &nbsp; Available user interactions with the <br /> 
 &nbsp; &nbsp; brain figure
+<br><br>
+[Hints and Tricks](https://github.com/smlacava/Horme/wiki/Hints-and-Tricks)
+<br>
+&nbsp; &nbsp; Some useful hints to use the toolbox <br /> 
+&nbsp; &nbsp; in any situation
