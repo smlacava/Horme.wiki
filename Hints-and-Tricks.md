@@ -6,6 +6,8 @@ The current tips are:
 
 - **Intensities normalization**: how to make more 3D brains with colored links among channels within the same color scale.
 
+- **Show the brain in different positions simultaneously**: how to save a single image containing the same brain in different positions
+
 However, you can always have a look to the [commands section](https://github.com/smlacava/Horme/wiki/Commands) in order to take a look to the normal usage of this toolbox.
 
 <br><br>
