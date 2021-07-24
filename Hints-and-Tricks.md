@@ -61,7 +61,7 @@ Now, it is finally possible to write down a simple code as example, which in thi
 
  &nbsp; &nbsp; brain3D(chanlocs, highlight, second_highlight, show_labels, links, intensities_2)
 
- &nbsp; &nbsp; brain3D(chanlocs, highlight, second_highlight, show_labels, links, intensities_3)*
+ &nbsp; &nbsp; brain3D(chanlocs, highlight, second_highlight, show_labels, links, intensities_3)
 
 </p>
 
