@@ -66,3 +66,24 @@ Now, it is finally possible to write down a simple code as example, which in thi
 </p>
 
 <br><br>
+
+
+## Show the brain in different positions simultaneously
+
+The [save_brain_positions](https://github.com/smlacava/Horme/blob/main/Utility/save_brain_positions.m) function, contained in the [Utility](https://github.com/smlacava/Horme/blob/main/Utility) folder of this repository, allows to save a single image representing the brain, with the eventual links and highlighted channels, in five different positions (top, left, right, front and back), such as in the following example:
+
+
+<p align="center">
+  <img src="https://github.com/smlacava/Horme/blob/main/Images/positions.jpg" width="800" title="3D brain">
+</p>
+
+The function can be used as:
+
+<p align="center">
+<b>save_brain_positions(imageDir, imageName, chanlocs, highlight, second_highlight, show_labels, links, intensities)</b>
+</p>
+
+The *imageDir* input argument represents the directory, with its path, in which the resulting image has to be saved, while *imageName* is the name of the image itself (without extension). The other input arguments are the same of the toolbox, so you can simply find their meaning in the [Commands section](https://github.com/smlacava/Horme/wiki/Commands) of this wiki.
+
+**Note that the script will save and then delete at the end of the process an image for each position (aux_top.jpg, aux_left.jpg, aux_right.jpg, aux_front.jpg and aux_back.jpg), so avoid having the some images with those names in the destination folder or they will be overwritten and then deleted!**
+
